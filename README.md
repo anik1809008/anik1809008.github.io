@@ -10,7 +10,8 @@ A plain HTML, CSS and JavaScript site. No build step.
 
 ## Change things
 - Text, papers, education: `index.html`
-- Links and research interests: the two lists at the top of `app.js`
+- Research areas: `index.html`, below the comment RESEARCH AREAS
+- Links: the list at the top of `app.js`
 - CV: replace `Anik_Kumar_Debnath_CV.pdf`, keeping the same file name
 - Photo: replace `anik.png` (transparent background; the sky blue comes from `--sky` in `index.html`)
 - Certificates: the `certificate-*.jpg` files

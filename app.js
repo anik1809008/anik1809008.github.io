@@ -1,20 +1,13 @@
 {
-/* ===== Links and research interests: edit here ===== */
+/* ===== Links: edit here. Research areas are in index.html ===== */
 const LINKS = [
   ['GitHub', 'https://github.com/anik1809008', 'M8 6 2 12l6 6M16 6l6 6-6 6'],
   ['CV', 'Anik_Kumar_Debnath_CV.pdf', 'M6 2h9l4 4v16H6zM9 11h7M9 15h7'],
   ['Google Scholar', 'https://scholar.google.com/citations?user=RHwtKWwAAAAJ&hl=en', 'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5'],
   ['LinkedIn', 'https://www.linkedin.com/in/anik-debnath008/', 'M3 5h18v14H3zM8 11a2 2 0 100-.1M5 16c1-3 5-3 6 0M14 10h4M14 14h4'],
   ['ResearchGate', 'https://www.researchgate.net/profile/Anik-Debnath', 'M9 3h6M10 3v6L4 20h16L14 9V3M7 15h10']];
-const TOPICS = [
-  {n: 'Multi-robot systems', c: '#1f4bff', t: '#fff', d: 'Simulated fleets of up to 32 warehouse robots that share one floor without colliding.', go: 'twin', l: 'Delay-resilient fleet'},
-  {n: 'Human-robot interaction', c: '#ff4b33', t: '#000', d: 'Robots that share space with people. In this scene they give way to the worker. My first hands-on work was with a UR3 cobot.', go: 'lab', l: 'Robotics lab'},
-  {n: 'Digital twins', c: '#00b39a', t: '#000', d: 'A live copy that works out where a silent robot could be, or when a production cell will fall behind.', go: 'cell', l: 'Production cell twin'},
-  {n: 'Safe robot learning', c: '#ffc400', t: '#000', d: 'Policies trained with MAPPO and QMIX, with a shield that blocks unsafe moves.', go: 'twin', l: 'Safety shield'},
-  {n: 'ROS 2 and automation', c: '#8247ff', t: '#fff', d: 'Trained policies running through ROS 2 into CoppeliaSim and Gazebo.', go: 'qmix', l: 'QMIX warehouse'},
-  {n: 'Large language models', c: '#ff85c8', t: '#000', d: 'An interest that began with a study of BERT-based models for Bengali text.', go: '', l: 'IEEE paper', u: 'https://ieeexplore.ieee.org/abstract/document/11159869'}];
-
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const AREAS = $$('.area'), TOPICS = AREAS.map(a => { const {c, t} = a.dataset; a.style.setProperty('--c', c); a.style.setProperty('--t', t); return {n: a.querySelector('h2').textContent, c, t} });
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
 $$('[data-l]').forEach(e => e.innerHTML = LINKS.map(([n, u, d]) => `<a href="${u}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>${n}</a>`).join(''));
 
@@ -102,7 +95,7 @@ class Warehouse {
 }
 let W = null, S = 48, sel = -1, tickAt = 0, paused = still; const T = 900;
 const hero = $('#hero'), fl = $('#floor');
-$('#sts').innerHTML = TOPICS.map((t, i) => `<button class="st" data-i="${i}" aria-pressed="false" style="--c:${t.c};--t:${t.t}">${t.n}</button>`).join('');
+$('#sts').innerHTML = TOPICS.map((t, i) => `<button class="st" data-i="${i}" aria-expanded="false" aria-controls="areas" style="--c:${t.c};--t:${t.t}">${t.n}</button>`).join('');
 const layout = () => {
   const w = hero.clientWidth; if (!w) return; const wide = w > 760, stns = []; let cols, rows;
   if (wide) { cols = w > 1700 ? 32 : w > 1000 ? 28 : 20; S = w / cols; rows = 8; const sw = 4, gap = (cols - sw * 3) / 4; for (let i = 0; i < 6; i++) stns.push({x: Math.round(gap + (i % 3) * (sw + gap)), y: 1 + (i / 3 | 0) * 4, w: sw, h: 2}) }
@@ -120,8 +113,10 @@ const scene = (g, w, h, t) => {
   for (const r of W.bots) { const [x, y] = P(r.cur, r.nxt); turn(r, .14); bot(g, x, y, S * .66, r.a, TOPICS[r.to].c, false) }
 };
 let pk = 0;
-$('#sts').onclick = e => { const b = e.target.closest('.st'); if (!b) return; const i = +b.dataset.i, t = TOPICS[i]; sel = i; $$('.st').forEach((x, j) => x.setAttribute('aria-pressed', j === i)); W.send(i);
-  $('#tell').style.setProperty('--c', t.c); $('#tell').innerHTML = `<b>${t.n}.</b> ${t.d} <a href="${t.u || '#' + t.go}"${t.go ? ` data-go="${t.go}"` : ''}>${t.l}</a>` };
+/* clicking a station opens its description; clicking it again closes it */
+$('#sts').onclick = e => { const b = e.target.closest('.st'); if (!b) return; const i = +b.dataset.i; sel = sel === i ? -1 : i;
+  $$('.st').forEach((x, j) => x.setAttribute('aria-expanded', j === sel)); AREAS.forEach((a, j) => a.hidden = j !== sel);
+  if (sel < 0) return; W.send(i); AREAS[i].querySelector('h2').focus({preventScroll: true}); AREAS[i].scrollIntoView({block: AREAS[i].offsetHeight > innerHeight - 60 ? 'start' : 'nearest', behavior: still ? 'auto' : 'smooth'}) };
 $('#pz').onclick = () => { paused = !paused; tickAt = performance.now() - pk * T; $('#pz').textContent = paused ? 'Play' : 'Pause' }; if (still) $('#pz').hidden = true;
 
 /* ===== Certificates open larger ===== */
