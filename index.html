@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Anik Kumar Debnath</title>
+<meta name="claude:search" content="Personal research portfolio of Anik Kumar Debnath, a robotics researcher. The home page has a short introduction with a round photo above a calm top-view warehouse, where four robots plan paths around a walking worker and each research interest is a coloured station to click. Projects and About pages cover digital twins, multi-agent reinforcement learning, publications, education, achievements and lab work. White background with bright colours. An academic homepage.">
+<meta name="description" content="Anik Kumar Debnath, robotics researcher: multi-robot systems, digital twins and safe reinforcement learning.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='7'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ffc400'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Chakra;src:url(assets/chakra-petch-latin-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Chakra;src:url(assets/chakra-petch-latin-700-normal.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:Instrument;src:url(assets/instrument-sans-latin-wght-normal.woff2);font-weight:400 700;font-display:swap}
+:root{--blue:#1f4bff;--red:#ff4b33;--yel:#ffc400;--teal:#00b39a;--vio:#8247ff;--pink:#ff85c8;--mute:#555;--line:#d9d9d9;--floor:#f3f3f3;--sky:#87ceeb;--disp:Chakra,"Arial Narrow",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:#fff;color:#000;color-scheme:light;font:17px/1.58 Instrument,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,42px)}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}a:hover{text-decoration-color:var(--red)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
+canvas,img,video{display:block;max-width:100%}img{height:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}h1:focus{outline:0}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}.sec{padding-block:clamp(44px,6vw,84px)}
+.small{font-size:14.5px;color:var(--mute)}main>section[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header .w{display:flex;justify-content:space-between;align-items:center;gap:10px;height:68px}
+header b a{font:700 20px var(--disp);text-decoration:none}
+nav{display:flex;gap:clamp(12px,3vw,34px);position:relative;height:100%;align-items:center;border-bottom:3px solid #000}
+nav a{text-decoration:none;padding:10px 0;font-weight:600}
+#nb{position:absolute;bottom:-3px;left:0;width:30px;height:15px;transition:transform .7s cubic-bezier(.6,0,.2,1)}
+@media(max-width:560px){header b .l{display:none}nav a{font-size:16px}}
+</style>
+<header><div class="w"><b><a href="#home">Anik <span class="l">Kumar Debnath</span></a></b><nav aria-label="Pages"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About me</a><svg id="nb" viewBox="0 0 30 15" aria-hidden="true"><rect x="1" y="1" width="28" height="9" rx="3"/><rect x="20" y="3" width="6" height="3" fill="#ffc400"/><circle cx="8" cy="11" r="3.6" fill="#1f4bff" stroke="#000"/><circle cx="22" cy="11" r="3.6" fill="#1f4bff" stroke="#000"/></svg></nav></div></header>
+<main>
+
+<section id="p-home">
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 clamp(20px,5vw,72px);align-items:start;padding-block:clamp(20px,2.6vw,34px) clamp(22px,2.4vw,32px)}
+.pic{background:var(--sky);border-radius:50%;overflow:hidden;aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center}
+.pic img{width:88%}
+.intro .pic{grid-column:2;grid-row:1/6;width:clamp(230px,23vw,300px)}
+.intro h1{font-size:clamp(38px,5vw,66px);letter-spacing:-.01em;align-self:end;padding-top:6px}
+.r{font:700 22px var(--disp);margin-top:12px}.s{margin-top:8px;font-size:16px;line-height:1.55}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.links a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 12px;border:2px solid #000;text-decoration:none;font-weight:600;font-size:16px}
+.links a:hover{background:#000;color:#fff}.links svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.hero{position:relative;background:var(--floor);overflow:hidden}
+#floor{position:absolute;inset:0;width:100%;height:100%}
+.st{position:absolute;font:700 clamp(14px,1.35vw,19px)/1.15 var(--disp);padding:6px;text-align:center;border:0;border-radius:10px;background:var(--c);color:var(--t)}
+.st:hover,.st[aria-pressed=true]{box-shadow:0 0 0 4px #000}
+.hud{display:flex;gap:20px;align-items:center;justify-content:space-between;min-height:84px;padding-block:14px}
+#tell{border-left:14px solid var(--c,#000);padding-left:12px;font-size:16px;line-height:1.45;max-width:80ch}
+.hud button{border:2px solid #000;padding:4px 14px;font-weight:600;flex:none}[hidden]{display:none!important}
+@media(max-width:640px){.intro .pic{grid-row:1;width:132px}.intro>:not(.pic):not(h1){grid-column:1/-1}.intro h1{align-self:center;padding:0}.r{margin-top:16px}.hud{align-items:flex-start;min-height:120px}}
+</style>
+<div class="w intro"><h1 tabindex="-1">Anik Kumar Debnath</h1><div class="pic"><img src="assets/anik.png" alt="Portrait of Anik Kumar Debnath" width="333" height="352"></div>
+<p class="r">PhD applicant</p>
+<p class="s">My research focuses on multi-agent systems, such as multi-AGV coordination using MAPPO with an uncertainty-aware digital twin, and cooperative warehouse agents using curriculum-trained QMIX deployed in ROS 2.</p>
+<div class="links" data-l></div></div>
+<div class="hero" id="hero"><canvas id="floor" role="img" aria-label="Animation: four robots drive between the research interest stations and give way to a walking worker"></canvas><div id="sts"></div></div>
+<div class="w hud"><p id="tell" role="status">Each station is a research interest. Choose one to send the robots there and see the related work.</p><button id="pz">Pause</button></div>
+
+<style>
+.vis{background:var(--blue);color:#fff}.vis .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 48px;padding-block:clamp(36px,5vw,64px)}
+.vis p{font-size:clamp(19px,1.9vw,24px);line-height:1.45}
+.feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 48px;align-items:center;margin-top:28px}
+.feat video,.vid{width:100%;aspect-ratio:16/9;background:#10181c}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px;margin:22px 0 24px}
+.nums div{border-top:8px solid var(--c);padding-top:8px;font-size:15.5px;line-height:1.4}.nums b{display:block;font:700 clamp(30px,3.4vw,44px)/1.1 var(--disp)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:8px 18px;background:#000;color:#fff;text-decoration:none;font-weight:600}.btn:hover{background:var(--blue)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.card{text-decoration:none;display:block}.card canvas{width:100%;aspect-ratio:16/9;background:var(--c);margin-bottom:16px}.card h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.card p{margin-top:6px}
+@media(max-width:820px){.vis .w,.feat,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="vis"><div class="w"><h2>Where I want to take this</h2><p>I want to build safe multi-robot systems that are proven in simulation first, then used in changing places: factories, logistics, healthcare and disaster response.</p></div></div>
+<div class="w sec"><h2>Robots that stay safe when messages are late</h2>
+<div class="feat"><video src="assets/warehouse-robots.mp4" poster="assets/warehouse-robots.jpg" controls muted playsinline loop preload="none" data-auto aria-label="Simulated run: 32 warehouse robots reach their goals without a collision"></video>
+<div><p>My current project controls a warehouse fleet with a digital twin, a path planner, reinforcement learning and a safety shield. Journal paper under review, 2026, sole author.</p>
+<div class="nums"><div style="--c:var(--teal)"><b>99.4%</b>success with 8 robots over 3,000 episodes</div><div style="--c:var(--blue)"><b>93.7%</b>success with 32 robots and late commands</div><div style="--c:var(--red)"><b>0</b>collisions in 16,000 episodes</div><div style="--c:var(--yel)"><b>9 ms</b>per decision for 32 robots, approximately</div></div>
+<a class="btn" href="#projects">See how it works</a></div></div></div>
+<div class="w" style="padding-bottom:clamp(44px,6vw,84px)"><div class="two">
+<a class="card" href="#qmix" data-go="qmix" style="--c:#ffc400"><canvas data-s="qmix"></canvas><h3>Two robots that learn who should do the job</h3><p>Cooperative pickup and delivery with QMIX, run in ROS 2 and CoppeliaSim. 2026</p></a>
+<a class="card" href="#cell" data-go="cell" style="--c:#00b39a"><canvas data-s="cell"></canvas><h3>A digital twin that moves work before a delay</h3><p>Two production cells with fault prediction, reinforcement learning and a live dashboard. 2025</p></a></div></div>
+
+<style>
+.pubs{background:var(--floor)}.pubs ol{list-style:none;margin:28px 0 0;padding:0}
+.pubs li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:4px 28px;padding:20px 0;border-top:2px solid #000;align-items:start}
+.pubs li>span{font:700 19px/1.25 var(--disp)}.pubs h3{font-size:20px}.pubs li p{margin-top:6px;max-width:80ch;font-size:16px}
+.pubs li a{font-weight:600;padding:8px 0}
+@media(max-width:680px){.pubs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="pubs"><div class="w sec"><h2>Publications</h2><ol>
+<li><span>Under review 2026</span><div><h3>Delay-Resilient Multi-Robot Coordination with Digital Twins and Safe RL</h3><p><b>A. K. Debnath</b>. Journal paper, sole author. Paper and code will be available after the review.</p></div></li>
+<li><span>ECCE 2025</span><div><h3>Aggregate Production Planning Optimization: Comparing the Efficiency of Particle Swarm Optimization and Simulated Annealing Algorithms</h3><p><b>A. Debnath</b>, S. M. F. Faisal, H. Mural, M. M. Hossain and M. Hasan. International Conference on Electrical, Computer and Communication Engineering, Chittagong, pp. 1-6.</p></div><a href="https://ieeexplore.ieee.org/abstract/document/11013082">IEEE Xplore</a></li>
+<li><span>NCIM 2025</span><div><h3>Multi-Class Cyberbullying Analysis in Bengali: A Comparative Study of BERT-Based Deep Learning Models</h3><p>P. Debnath and <b>A. K. Debnath</b>. International Conference on Next-Generation Computing, IoT and Machine Learning, Gazipur, pp. 1-6.</p></div><a href="https://ieeexplore.ieee.org/abstract/document/11159869">IEEE Xplore</a></li>
+<li><span>QPAIN 2025</span><div><h3>ESP32-Based Wi-Fi CSI for Traffic Monitoring and Congestion Detection: Enabling Signal Automation for Efficient Urban Transportation</h3><p>R. R. Bin Shahid, S. M. Fahim Faisal, H. Mural, <b>A. K. Debnath</b>, I. H. Ruman Talukder and M. M. Hossain. International Conference on Quantum Photonics, Artificial Intelligence, and Networking, Rangpur, pp. 1-6.</p></div><a href="https://ieeexplore.ieee.org/abstract/document/11172128">IEEE Xplore</a></li>
+<li><span>EICT 2025</span><div><h3>Portable Network-Connected Monitoring Device for EV Induction Motors Using ESP32 and Raspberry Pi with Multi-Sensor Data</h3><p>R. Ahmed, J. I. Haider, M. Hasan, <b>A. K. Debnath</b>, W. Ahmed and S. Uddin. International Conference on Electrical Information and Communication Technology, Khulna, pp. 1-5.</p></div><a href="https://ieeexplore.ieee.org/abstract/document/11355550">IEEE Xplore</a></li>
+</ol></div></div>
+</section>
+
+<section id="p-projects" hidden>
+<style>
+.pt{padding-top:clamp(28px,4vw,52px)}.pt h1,.me h1{font-size:clamp(42px,5.4vw,72px)}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.jump button{padding:8px 16px;font-weight:600;background:var(--c);color:var(--t,#000)}.jump button:hover{box-shadow:0 0 0 3px #000}
+.pj{border-top:14px solid var(--c)}.pj .meta{margin:10px 0 0;color:var(--mute)}
+.pj h2+.meta+*{margin-top:26px}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 52px;margin-top:36px}
+.g h3,.blk h3{margin-bottom:8px}.blk{margin-top:40px}
+.parts{list-style:none;margin:0;padding:0;display:grid;gap:10px}.parts li{border-left:14px solid var(--c);padding-left:14px}
+.bar{display:grid;grid-template-columns:minmax(120px,230px) minmax(0,1fr);gap:4px 16px;align-items:center;margin-top:10px}
+.bar i{display:block;height:38px;background:var(--c);width:var(--v);min-width:3px}.bar span{display:flex;align-items:center;gap:10px}.bar b{font:700 22px var(--disp)}
+.dia{overflow-x:auto}.dia img{min-width:680px;width:100%}
+.tools{margin-top:34px}
+.tog{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.tog button{border:2px solid #000;padding:6px 14px;font-weight:600}.tog [aria-pressed=true]{background:#000;color:#fff}
+.sq{width:100%;aspect-ratio:1/1;max-width:560px;background:var(--floor)}
+.rec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.rec a{text-decoration:none;display:block}.rec div{position:relative;margin-bottom:10px}.rec img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.rec div::after{content:"";position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:14px}
+.rec div::after{background:#000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 3l15 9-15 9z' fill='%23fff'/%3E%3C/svg%3E") no-repeat 55% 50%/28px}
+.rec a:hover div::after{background-color:var(--red)}.rec strong{text-decoration:underline;text-underline-offset:4px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:11px 10px 11px 0;border-bottom:1px solid #000}thead th{border-bottom:3px solid #000}td{font:700 20px var(--disp)}th{font-weight:600}
+@media(max-width:760px){.g,.rec{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="w pt" style="padding-bottom:44px"><h1 tabindex="-1">Projects</h1><p style="margin-top:14px">Warehouse fleets, cooperative learning and digital twins, mostly tested in simulation. Lab work with real robots is at the end.</p>
+<div class="jump"><button data-j="twin" style="--c:var(--blue);--t:#fff">Delay-resilient fleet</button><button data-j="qmix" style="--c:var(--yel)">QMIX warehouse</button><button data-j="cell" style="--c:var(--teal)">Production cell twin</button><button data-j="lab" style="--c:var(--pink)">Robotics lab</button></div></div>
+
+<article class="pj" id="twin" style="--c:var(--blue)"><div class="w sec">
+<h2>Delay-Resilient Multi-Robot Coordination with Digital Twins and Safe RL</h2><p class="meta">Journal paper under review, sole author, 2026</p>
+<video class="vid" src="assets/warehouse-robots.mp4" poster="assets/warehouse-robots.jpg" controls muted playsinline preload="none" aria-label="Simulated run: 32 warehouse robots reach their goals without a collision"></video>
+<div class="g"><div><h3>The problem</h3><p>A central controller needs to know where every robot is. When position reports arrive late, it acts on old positions, and robots can collide.</p>
+<p style="margin-top:14px">This controller moves a fleet of warehouse robots (AGVs) safely, even when wireless communication is late or lost.</p></div>
+<div><h3>My approach</h3><ul class="parts"><li style="--c:var(--teal)"><b>Digital twin</b> replays past commands to find where each robot could be now.</li><li style="--c:var(--blue)"><b>Path planner</b> guides the fleet when information is fresh.</li><li style="--c:var(--yel)"><b>Reinforcement learning (MAPPO)</b> takes over when positions are uncertain.</li><li style="--c:var(--red)"><b>Safety shield</b> blocks every move that could cause a collision.</li></ul></div></div>
+<div class="blk"><h3>How it works</h3><div class="dia" tabindex="0" role="region" aria-label="System diagram"><img src="assets/how-it-works.png" width="1920" height="1080" loading="lazy" alt="Loop diagram. Robots send late or lost reports to the digital twin, which works out where each robot could be. A path planner or a learned policy picks the next moves. The safety shield blocks any move that could end in a collision and sends safe commands back to the robots."></div></div>
+<div class="blk"><h3>32 robots with late commands: success rate in simulation</h3>
+<div class="bar"><span>My controller</span><span style="--c:var(--blue)"><i style="--v:70%"></i><b>93.7%</b></span></div><div class="bar"><span>Best learned baseline</span><span style="--c:#9a9a9a"><i style="--v:9.34%"></i><b>12.5%</b></span></div></div>
+<div class="nums" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:36px"><div style="--c:var(--teal)"><b>99.4%</b>success with 8 robots over 3,000 episodes</div><div style="--c:var(--red)"><b>0</b>collisions in 16,000 episodes</div><div style="--c:var(--yel)"><b>9 ms</b>per decision for 32 robots, approximately</div></div>
+<div class="g"><div><h3>The hard part</h3><p>My earlier controller was safe, but it completed only 22.0% of episodes with 32 robots. I retrained the policy and redesigned how it chooses among safe moves, which raised this to 94.2%.</p></div><div><h3>Tools</h3><p>Python, PyTorch, MAPPO, multi-agent path finding, digital twin</p><p style="margin-top:14px">Paper and code will be available after the review.</p></div></div>
+</div></article>
+
+<article class="pj" id="qmix" style="--c:var(--yel)"><div class="w sec">
+<h2>Cooperative Multi-Agent Warehouse Coordination Using QMIX and ROS 2</h2><p class="meta">Research project, 2026</p>
+<div class="g"><div><div class="tog" id="who"><button data-r="0" aria-pressed="true">Robot 0 takes the job</button><button data-r="1" aria-pressed="false">Robot 1 takes the job</button></div><canvas class="sq" data-s="qbig" role="img" aria-label="Two robots on a five by five grid with obstacles. One collects a box and delivers it."></canvas><p class="small" style="margin-top:10px">Illustration on the project’s real 5 by 5 grid. The recordings below show the trained policy.</p></div>
+<div><h3>The problem</h3><p>Two warehouse robots share pickup and delivery tasks around obstacles. Cooperation gets harder to learn when the task locations keep changing.</p>
+<h3 style="margin-top:26px">My approach</h3><p>I built a custom grid environment and a QMIX trainer in PyTorch: each robot decides from what it observes, and a mixing network trains them as a team. Training starts easy and gets harder in stages. The trained policy then runs through ROS 2 Jazzy into CoppeliaSim.</p>
+<h3 style="margin-top:26px">What the robots learned</h3><p id="qt" role="status"></p></div></div>
+<div class="blk"><h3>Recordings from CoppeliaSim</h3><div class="rec"><a href="https://docs.google.com/presentation/d/1w0L3teG5fkcYQSOeioMCswnynY83XpVSOfwNWeSV3AM/present"><div><img src="assets/coppelia-robot0.jpg" loading="lazy" alt="CoppeliaSim scene with two robots, obstacles, a pickup point and a drop point"></div><strong>Robot 0 moves</strong> (two videos)</a><a href="https://docs.google.com/presentation/d/175p_Wm0KlpqeYaXFHsfM11otE-AfpqVrCulle-fE39U/present"><div><img src="assets/coppelia-robot1.jpg" loading="lazy" alt="CoppeliaSim scene with a different task layout"></div><strong>Robot 1 moves</strong> (two videos)</a></div></div>
+<div class="blk"><h3>The order of training mattered</h3><p>I compared two training orders. Learning to pass obstacles first, then random tasks, gave more deliveries, fewer collisions and shorter runs.</p>
+<table style="margin-top:14px"><thead><tr><th>Result</th><th>Obstacles first (3A)</th><th>Random tasks first (3B)</th></tr></thead><tbody><tr><th>Task success</th><td>75%</td><td>68%</td></tr><tr><th>Collision measure</th><td>0.14</td><td>0.51</td></tr><tr><th>Average steps</th><td>24.89</td><td>30.45</td></tr></tbody></table></div>
+<div class="g"><div><h3>Limits</h3><p>One robot sometimes does more of the work than the other. Movement is step by step on a grid, and robots cannot hand a task over yet.</p></div><div><h3>Tools</h3><p>Python, PyTorch, QMIX, curriculum learning, ROS 2 Jazzy, CoppeliaSim</p><p style="margin-top:18px"><a class="btn" href="https://github.com/anik1809008/warehouse-marl-qmix">Code on GitHub</a></p></div></div>
+</div></article>
+
+<article class="pj" id="cell" style="--c:var(--teal)"><div class="w sec">
+<h2>Intelligent Digital Twin with RL-Based Decision Support</h2><p class="meta">Research project, 2025</p>
+<canvas data-s="cell" class="vid" style="background:var(--teal)" role="img" aria-label="Two production cells and their digital twin. When cell B slows down, boxes move to cell A."></canvas>
+<div class="g"><div><h3>The problem</h3><p>Production lines face sudden delays, uneven workloads and equipment faults. By the time a delay is visible, output is already lost.</p></div>
+<div><h3>My approach</h3><ul class="parts"><li style="--c:var(--blue)"><b>Twin</b> of two production cells in Gazebo and ROS 2, tracking task times and workload.</li><li style="--c:var(--red)"><b>Fault prediction</b> that rates delay risk as low, medium or high.</li><li style="--c:var(--yel)"><b>Q-learning</b> that moves 0 to 80% of the work to the other cell.</li><li style="--c:var(--teal)"><b>Resilience score</b> covering throughput, delay, balance, recovery and stability.</li></ul></div>
+<div><h3>Live dashboard</h3><p>A web dashboard shows cell state, predicted faults, decisions and the resilience score, updated about once a second. Every event is logged for analysis.</p></div>
+<div><h3>Tools</h3><p>Python, ROS 2 Jazzy, Gazebo, Q-learning, FastAPI, WebSocket, JavaScript</p><p style="margin-top:18px"><a class="btn" href="https://github.com/anik1809008/ros2-cognitive-production-cell-fault-prediction">Code on GitHub</a></p></div></div>
+</div></article>
+
+<style>.lab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.lab canvas{width:100%;aspect-ratio:4/3;background:var(--c);margin-bottom:16px}.lab p{margin-top:8px}@media(max-width:820px){.lab{grid-template-columns:minmax(0,1fr)}}</style>
+<article class="pj" id="lab" style="--c:var(--pink)"><div class="w sec"><h2>Robotics lab</h2><p class="meta">Undergraduate lab work at CUET, 2023 to 2024</p>
+<div class="lab"><div><canvas data-s="arm" style="--c:var(--pink)"></canvas><h3>UR3 cobot arm</h3><p>Our team programmed a UR3 to pick up a marker, move to a sheet of paper and draw a rectangle on its own. I also programmed pick and place and colour sorting on a Festo production line. 2024</p><p><a href="https://docs.google.com/presentation/d/1GmWWiey6yJQxz5j1xrFcCGhM8F_LqchI3oyySyVihUk/present">Watch the lab videos</a></p></div>
+<div><canvas data-s="lidar" style="--c:var(--blue)"></canvas><h3>TurtleBot 4 navigation</h3><p>Indoor navigation with SLAM and real-time obstacle avoidance, using an iRobot Create 3 base, Raspberry Pi 4, OAK-D camera, LiDAR and ROS 2. 2024</p></div>
+<div><canvas data-s="plc" style="--c:var(--yel)"></canvas><h3>PLC, HMI and SCADA</h3><p>Real-time control logic in ladder programming, tested and monitored through PLC, HMI and SCADA systems. 2023</p></div></div></div></article>
+</section>
+
+<section id="p-about" hidden>
+<style>
+.me{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:28px clamp(28px,5vw,72px);align-items:center}
+.me .pic{width:min(100%,360px);justify-self:end}
+.me .tx{padding-block:20px 32px}.me p+p{margin-top:14px}
+.tl{list-style:none;margin:28px 0 0;padding:0}
+.tl li{display:grid;grid-template-columns:170px 34px minmax(0,1fr);gap:0 18px}.tl li>span{font:700 18px/1.4 var(--disp)}
+.tl i{background:linear-gradient(#000,#000) center/3px 100% no-repeat;position:relative}.tl li:last-child i{background:none}
+.tl i::before{content:"";position:absolute;inset:0 1px auto;height:32px;border-radius:9px;background:radial-gradient(circle,#fff 0 5px,transparent 5.5px),linear-gradient(var(--c),var(--c)) center/20px 20px no-repeat,#000}
+.tl li div{padding-bottom:34px}.tl p{margin-top:5px}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px 32px;margin-top:26px}.sk div{border-top:8px solid var(--c);padding-top:12px}.sk p{margin-top:6px}
+.li{list-style:none;padding:0;margin:20px 0 0}.li li{padding:13px 0;border-top:2px solid #000}.li b{display:block}
+@media(max-width:760px){.me{grid-template-columns:minmax(0,1fr)}.me .pic{justify-self:start;width:240px;grid-row:1}.tl li{grid-template-columns:34px minmax(0,1fr)}.tl li>span{grid-column:2}.tl i{grid-row:1/3;grid-column:1}.tl li div{grid-column:2}}
+</style>
+<div class="w pt me"><div class="tx"><h1 tabindex="-1">About me</h1>
+<p style="margin-top:20px">I am an independent researcher from Cumilla, Bangladesh, and a PhD applicant. I studied Mechatronics and Industrial Engineering at Chittagong University of Engineering &amp; Technology (CUET).</p>
+<p>My research is about teams of robots: warehouse fleets that share information, learn to cooperate and keep safe when communication fails. I use digital twins, path planning and reinforcement learning, and I test my work in simulators and ROS 2.</p>
+<p>I came to this from the factory side. My thesis compared two algorithms for production planning, and in the lab I programmed a UR3 cobot, a TurtleBot 4 and PLC systems.</p>
+<div class="links" data-l></div></div><div class="pic"><img src="assets/anik.png" alt="Portrait of Anik Kumar Debnath" width="333" height="352"></div></div>
+<div class="w sec"><h2>Education and experience</h2><ul class="tl">
+<li style="--c:var(--teal)"><span>Feb 2019 to Jul 2024</span><i></i><div><h3>BSc in Mechatronics and Industrial Engineering</h3><p>Chittagong University of Engineering &amp; Technology (CUET). CGPA 3.52 out of 4.00, and 3.92 in the last four semesters. 12th in merit position.</p></div></li>
+<li style="--c:var(--red)"><span>Jun 2023 to Jun 2024</span><i></i><div><h3>Undergraduate thesis research</h3><p>CUET, supervised by Md. Fahim Faisal. Compared particle swarm optimization and simulated annealing for aggregate production planning. Published at ECCE 2025.</p></div></li>
+<li style="--c:var(--yel)"><span>Sep to Oct 2023</span><i></i><div><h3>Industrial attachment training</h3><p>Bangladesh Industrial Technical Assistance Centre (BITAC). Nine working days, full attendance. Machining, fabrication, precision measurement, maintenance and tool-room work.</p></div></li></ul></div>
+<div style="background:var(--floor)"><div class="w sec"><h2>Skills</h2><div class="sk"><div style="--c:var(--blue)"><h3>Programming</h3><p>Python, MATLAB, C++</p></div><div style="--c:var(--red)"><h3>Robotics and automation</h3><p>ROS 2, Gazebo, CoppeliaSim, Siemens TIA Portal, PLC, SCADA, AutoCAD</p></div><div style="--c:var(--yel)"><h3>Machine learning</h3><p>PyTorch, TensorFlow, Scikit-learn, NLTK</p></div><div style="--c:var(--teal)"><h3>Data and tools</h3><p>Pandas, NumPy, Matplotlib, Seaborn, Excel, Jupyter, Git, LaTeX</p></div></div></div></div>
+<style>
+.ach{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);background:var(--blue);color:#fff;margin-top:28px;align-items:center}
+.ach b{background:var(--yel);color:#000;font:700 clamp(46px,6vw,80px)/1 var(--disp);padding:clamp(28px,4vw,52px) 16px;text-align:center;align-self:stretch;display:grid;place-items:center}
+.ach div{padding:24px clamp(20px,3vw,40px)}.ach p{margin-top:8px}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:40px}
+.certs button{display:block;width:100%;padding:0;border:2px solid #000;margin-bottom:14px;cursor:zoom-in}.certs button:hover{box-shadow:0 0 0 4px var(--blue)}
+.certs img{width:100%;aspect-ratio:10/7;object-fit:contain;background:#fff}.certs p{margin-top:6px}
+dialog{border:0;padding:0;width:min(94vw,1100px);max-height:92vh;background:#fff}dialog::backdrop{background:rgba(0,0,0,.75)}dialog img{width:100%;max-height:78vh;object-fit:contain}dialog form{display:flex;justify-content:flex-end;padding:8px}dialog form button{background:#000;color:#fff;padding:6px 18px;font-weight:600}
+@media(max-width:760px){.ach,.certs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="w sec"><h2>Achievements</h2>
+<div class="ach"><b>7 of 8</b><div><h3>Government scholarship</h3><p>Awarded in seven of my eight undergraduate semesters at CUET. Directorate of Technical Education, Bangladesh, 2019 to 2024.</p></div></div>
+<div class="certs">
+<div><button data-c="iso" aria-label="Enlarge the ISO workshop certificate"><img src="assets/certificate-iso.jpg" alt="" loading="lazy"></button><h3>ISO certification workshop</h3><p>“Roadmap to ISO 14001:2015 and ISO 45001:2018 Certification”, Department of MIE, CUET. December 2023</p></div>
+<div><button data-c="wad" aria-label="Enlarge the Wadhwani Foundation certificate"><img src="assets/certificate-wad.jpg" alt="" loading="lazy"></button><h3>Employability Skills, JobReady</h3><p>113-hour course, Wadhwani Foundation. December 2024</p></div></div></div>
+<div class="w two" style="padding-bottom:clamp(44px,6vw,84px)"><div><h2>Training and presentation</h2><ul class="li"><li><b>Industrial attachment training</b>Bangladesh Industrial Technical Assistance Centre (BITAC), Ministry of Industries, 2023</li><li><b>Poster presentation</b>QPAIN 2025, with a certificate of presentation</li></ul></div>
+<div><h2>Leadership</h2><ul class="li"><li><b>Organizing Secretary</b>Greater Cumilla Students Forum, CUET, 2022 to 2024</li><li><b>Executive Member</b>Robo Mechatronics Association (RMA), 2023 to 2024</li></ul></div></div>
+<dialog id="big" aria-label="Certificate"><form method="dialog"><button>Close</button></form><img alt=""></dialog>
+</section>
+</main>
+<style>footer{background:#000;color:#fff}footer .w{padding-block:clamp(40px,5vw,64px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:22px 48px;align-items:end}footer p{margin-top:10px}footer .m{font:700 clamp(20px,2.4vw,30px) var(--disp);overflow-wrap:anywhere}footer .links a{border-color:#fff}footer .links a:hover{background:var(--yel);border-color:var(--yel);color:#000}
+.strip{display:flex;height:12px}.strip i{flex:1}</style>
+<footer><div class="strip" aria-hidden="true"><i style="background:var(--blue)"></i><i style="background:var(--red)"></i><i style="background:var(--yel)"></i><i style="background:var(--teal)"></i><i style="background:var(--vio)"></i><i style="background:var(--pink)"></i></div><div class="w"><div><h2>Let’s talk about research</h2><p>I am applying for PhD positions in multi-robot systems and safe robot learning.</p><p class="m"><a href="mailto:debnathanik940@gmail.com">debnathanik940@gmail.com</a></p></div><div class="links" data-l></div></div></footer>
+<script src="app.js"></script>
+</body></html>
