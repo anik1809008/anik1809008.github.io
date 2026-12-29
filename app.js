@@ -2,7 +2,7 @@
 /* ===== Links and research interests: edit here ===== */
 const LINKS = [
   ['GitHub', 'https://github.com/anik1809008', 'M8 6 2 12l6 6M16 6l6 6-6 6'],
-  ['CV', 'assets/Anik_Kumar_Debnath_CV.pdf', 'M6 2h9l4 4v16H6zM9 11h7M9 15h7'],
+  ['CV', 'Anik_Kumar_Debnath_CV.pdf', 'M6 2h9l4 4v16H6zM9 11h7M9 15h7'],
   ['Google Scholar', 'https://scholar.google.com/citations?user=RHwtKWwAAAAJ&hl=en', 'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5'],
   ['LinkedIn', 'https://www.linkedin.com/in/anik-debnath008/', 'M3 5h18v14H3zM8 11a2 2 0 100-.1M5 16c1-3 5-3 6 0M14 10h4M14 14h4'],
   ['ResearchGate', 'https://www.researchgate.net/profile/Anik-Debnath', 'M9 3h6M10 3v6L4 20h16L14 9V3M7 15h10']];

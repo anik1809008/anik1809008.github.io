@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='7'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ffc400'/%3E%3C/svg%3E">
 <style>
-@font-face{font-family:Chakra;src:url(assets/chakra-petch-latin-600-normal.woff2);font-weight:600;font-display:swap}
-@font-face{font-family:Chakra;src:url(assets/chakra-petch-latin-700-normal.woff2);font-weight:700;font-display:swap}
-@font-face{font-family:Instrument;src:url(assets/instrument-sans-latin-wght-normal.woff2);font-weight:400 700;font-display:swap}
+@font-face{font-family:Chakra;src:url(chakra-petch-latin-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Chakra;src:url(chakra-petch-latin-700-normal.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:Instrument;src:url(instrument-sans-latin-wght-normal.woff2);font-weight:400 700;font-display:swap}
 :root{--blue:#1f4bff;--red:#ff4b33;--yel:#ffc400;--teal:#00b39a;--vio:#8247ff;--pink:#ff85c8;--mute:#555;--line:#d9d9d9;--floor:#f3f3f3;--sky:#87ceeb;--disp:Chakra,"Arial Narrow",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
 body{margin:0;background:#fff;color:#000;color-scheme:light;font:17px/1.58 Instrument,Arial,sans-serif;overflow-x:clip}
@@ -53,7 +53,7 @@ nav a{text-decoration:none;padding:10px 0;font-weight:600}
 .hud button{border:2px solid #000;padding:4px 14px;font-weight:600;flex:none}[hidden]{display:none!important}
 @media(max-width:640px){.intro .pic{grid-row:1;width:132px}.intro>:not(.pic):not(h1){grid-column:1/-1}.intro h1{align-self:center;padding:0}.r{margin-top:16px}.hud{align-items:flex-start;min-height:120px}}
 </style>
-<div class="w intro"><h1 tabindex="-1">Anik Kumar Debnath</h1><div class="pic"><img src="assets/anik.png" alt="Portrait of Anik Kumar Debnath" width="333" height="352"></div>
+<div class="w intro"><h1 tabindex="-1">Anik Kumar Debnath</h1><div class="pic"><img src="anik.png" alt="Portrait of Anik Kumar Debnath" width="333" height="352"></div>
 <p class="r">PhD applicant</p>
 <p class="s">My research focuses on multi-agent systems, such as multi-AGV coordination using MAPPO with an uncertainty-aware digital twin, and cooperative warehouse agents using curriculum-trained QMIX deployed in ROS 2.</p>
 <div class="links" data-l></div></div>
@@ -74,7 +74,7 @@ nav a{text-decoration:none;padding:10px 0;font-weight:600}
 </style>
 <div class="vis"><div class="w"><h2>Where I want to take this</h2><p>I want to build safe multi-robot systems that are proven in simulation first, then used in changing places: factories, logistics, healthcare and disaster response.</p></div></div>
 <div class="w sec"><h2>Robots that stay safe when messages are late</h2>
-<div class="feat"><video src="assets/warehouse-robots.mp4" poster="assets/warehouse-robots.jpg" controls muted playsinline loop preload="none" data-auto aria-label="Simulated run: 32 warehouse robots reach their goals without a collision"></video>
+<div class="feat"><video src="warehouse-robots.mp4" poster="warehouse-robots.jpg" controls muted playsinline loop preload="none" data-auto aria-label="Simulated run: 32 warehouse robots reach their goals without a collision"></video>
 <div><p>My current project controls a warehouse fleet with a digital twin, a path planner, reinforcement learning and a safety shield. Journal paper under review, 2026, sole author.</p>
 <div class="nums"><div style="--c:var(--teal)"><b>99.4%</b>success with 8 robots over 3,000 episodes</div><div style="--c:var(--blue)"><b>93.7%</b>success with 32 robots and late commands</div><div style="--c:var(--red)"><b>0</b>collisions in 16,000 episodes</div><div style="--c:var(--yel)"><b>9 ms</b>per decision for 32 robots, approximately</div></div>
 <a class="btn" href="#projects">See how it works</a></div></div></div>
@@ -126,11 +126,11 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:11px 10p
 
 <article class="pj" id="twin" style="--c:var(--blue)"><div class="w sec">
 <h2>Delay-Resilient Multi-Robot Coordination with Digital Twins and Safe RL</h2><p class="meta">Journal paper under review, sole author, 2026</p>
-<video class="vid" src="assets/warehouse-robots.mp4" poster="assets/warehouse-robots.jpg" controls muted playsinline preload="none" aria-label="Simulated run: 32 warehouse robots reach their goals without a collision"></video>
+<video class="vid" src="warehouse-robots.mp4" poster="warehouse-robots.jpg" controls muted playsinline preload="none" aria-label="Simulated run: 32 warehouse robots reach their goals without a collision"></video>
 <div class="g"><div><h3>The problem</h3><p>A central controller needs to know where every robot is. When position reports arrive late, it acts on old positions, and robots can collide.</p>
 <p style="margin-top:14px">This controller moves a fleet of warehouse robots (AGVs) safely, even when wireless communication is late or lost.</p></div>
 <div><h3>My approach</h3><ul class="parts"><li style="--c:var(--teal)"><b>Digital twin</b> replays past commands to find where each robot could be now.</li><li style="--c:var(--blue)"><b>Path planner</b> guides the fleet when information is fresh.</li><li style="--c:var(--yel)"><b>Reinforcement learning (MAPPO)</b> takes over when positions are uncertain.</li><li style="--c:var(--red)"><b>Safety shield</b> blocks every move that could cause a collision.</li></ul></div></div>
-<div class="blk"><h3>How it works</h3><div class="dia" tabindex="0" role="region" aria-label="System diagram"><img src="assets/how-it-works.png" width="1920" height="1080" loading="lazy" alt="Loop diagram. Robots send late or lost reports to the digital twin, which works out where each robot could be. A path planner or a learned policy picks the next moves. The safety shield blocks any move that could end in a collision and sends safe commands back to the robots."></div></div>
+<div class="blk"><h3>How it works</h3><div class="dia" tabindex="0" role="region" aria-label="System diagram"><img src="how-it-works.png" width="1920" height="1080" loading="lazy" alt="Loop diagram. Robots send late or lost reports to the digital twin, which works out where each robot could be. A path planner or a learned policy picks the next moves. The safety shield blocks any move that could end in a collision and sends safe commands back to the robots."></div></div>
 <div class="blk"><h3>32 robots with late commands: success rate in simulation</h3>
 <div class="bar"><span>My controller</span><span style="--c:var(--blue)"><i style="--v:70%"></i><b>93.7%</b></span></div><div class="bar"><span>Best learned baseline</span><span style="--c:#9a9a9a"><i style="--v:9.34%"></i><b>12.5%</b></span></div></div>
 <div class="nums" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:36px"><div style="--c:var(--teal)"><b>99.4%</b>success with 8 robots over 3,000 episodes</div><div style="--c:var(--red)"><b>0</b>collisions in 16,000 episodes</div><div style="--c:var(--yel)"><b>9 ms</b>per decision for 32 robots, approximately</div></div>
@@ -143,7 +143,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:11px 10p
 <div><h3>The problem</h3><p>Two warehouse robots share pickup and delivery tasks around obstacles. Cooperation gets harder to learn when the task locations keep changing.</p>
 <h3 style="margin-top:26px">My approach</h3><p>I built a custom grid environment and a QMIX trainer in PyTorch: each robot decides from what it observes, and a mixing network trains them as a team. Training starts easy and gets harder in stages. The trained policy then runs through ROS 2 Jazzy into CoppeliaSim.</p>
 <h3 style="margin-top:26px">What the robots learned</h3><p id="qt" role="status"></p></div></div>
-<div class="blk"><h3>Recordings from CoppeliaSim</h3><div class="rec"><a href="https://docs.google.com/presentation/d/1w0L3teG5fkcYQSOeioMCswnynY83XpVSOfwNWeSV3AM/present"><div><img src="assets/coppelia-robot0.jpg" loading="lazy" alt="CoppeliaSim scene with two robots, obstacles, a pickup point and a drop point"></div><strong>Robot 0 moves</strong> (two videos)</a><a href="https://docs.google.com/presentation/d/175p_Wm0KlpqeYaXFHsfM11otE-AfpqVrCulle-fE39U/present"><div><img src="assets/coppelia-robot1.jpg" loading="lazy" alt="CoppeliaSim scene with a different task layout"></div><strong>Robot 1 moves</strong> (two videos)</a></div></div>
+<div class="blk"><h3>Recordings from CoppeliaSim</h3><div class="rec"><a href="https://docs.google.com/presentation/d/1w0L3teG5fkcYQSOeioMCswnynY83XpVSOfwNWeSV3AM/present"><div><img src="coppelia-robot0.jpg" loading="lazy" alt="CoppeliaSim scene with two robots, obstacles, a pickup point and a drop point"></div><strong>Robot 0 moves</strong> (two videos)</a><a href="https://docs.google.com/presentation/d/175p_Wm0KlpqeYaXFHsfM11otE-AfpqVrCulle-fE39U/present"><div><img src="coppelia-robot1.jpg" loading="lazy" alt="CoppeliaSim scene with a different task layout"></div><strong>Robot 1 moves</strong> (two videos)</a></div></div>
 <div class="blk"><h3>The order of training mattered</h3><p>I compared two training orders. Learning to pass obstacles first, then random tasks, gave more deliveries, fewer collisions and shorter runs.</p>
 <table style="margin-top:14px"><thead><tr><th>Result</th><th>Obstacles first (3A)</th><th>Random tasks first (3B)</th></tr></thead><tbody><tr><th>Task success</th><td>75%</td><td>68%</td></tr><tr><th>Collision measure</th><td>0.14</td><td>0.51</td></tr><tr><th>Average steps</th><td>24.89</td><td>30.45</td></tr></tbody></table></div>
 <div class="g"><div><h3>Limits</h3><p>One robot sometimes does more of the work than the other. Movement is step by step on a grid, and robots cannot hand a task over yet.</p></div><div><h3>Tools</h3><p>Python, PyTorch, QMIX, curriculum learning, ROS 2 Jazzy, CoppeliaSim</p><p style="margin-top:18px"><a class="btn" href="https://github.com/anik1809008/warehouse-marl-qmix">Code on GitHub</a></p></div></div>
@@ -183,7 +183,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:11px 10p
 <p style="margin-top:20px">I am an independent researcher from Cumilla, Bangladesh, and a PhD applicant. I studied Mechatronics and Industrial Engineering at Chittagong University of Engineering &amp; Technology (CUET).</p>
 <p>My research is about teams of robots: warehouse fleets that share information, learn to cooperate and keep safe when communication fails. I use digital twins, path planning and reinforcement learning, and I test my work in simulators and ROS 2.</p>
 <p>I came to this from the factory side. My thesis compared two algorithms for production planning, and in the lab I programmed a UR3 cobot, a TurtleBot 4 and PLC systems.</p>
-<div class="links" data-l></div></div><div class="pic"><img src="assets/anik.png" alt="Portrait of Anik Kumar Debnath" width="333" height="352"></div></div>
+<div class="links" data-l></div></div><div class="pic"><img src="anik.png" alt="Portrait of Anik Kumar Debnath" width="333" height="352"></div></div>
 <div class="w sec"><h2>Education and experience</h2><ul class="tl">
 <li style="--c:var(--teal)"><span>Feb 2019 to Jul 2024</span><i></i><div><h3>BSc in Mechatronics and Industrial Engineering</h3><p>Chittagong University of Engineering &amp; Technology (CUET). CGPA 3.52 out of 4.00, and 3.92 in the last four semesters. 12th in merit position.</p></div></li>
 <li style="--c:var(--red)"><span>Jun 2023 to Jun 2024</span><i></i><div><h3>Undergraduate thesis research</h3><p>CUET, supervised by Md. Fahim Faisal. Compared particle swarm optimization and simulated annealing for aggregate production planning. Published at ECCE 2025.</p></div></li>
@@ -202,8 +202,8 @@ dialog{border:0;padding:0;width:min(94vw,1100px);max-height:92vh;background:#fff
 <div class="w sec"><h2>Achievements</h2>
 <div class="ach"><b>7 of 8</b><div><h3>Government scholarship</h3><p>Awarded in seven of my eight undergraduate semesters at CUET. Directorate of Technical Education, Bangladesh, 2019 to 2024.</p></div></div>
 <div class="certs">
-<div><button data-c="iso" aria-label="Enlarge the ISO workshop certificate"><img src="assets/certificate-iso.jpg" alt="" loading="lazy"></button><h3>ISO certification workshop</h3><p>“Roadmap to ISO 14001:2015 and ISO 45001:2018 Certification”, Department of MIE, CUET. December 2023</p></div>
-<div><button data-c="wad" aria-label="Enlarge the Wadhwani Foundation certificate"><img src="assets/certificate-wad.jpg" alt="" loading="lazy"></button><h3>Employability Skills, JobReady</h3><p>113-hour course, Wadhwani Foundation. December 2024</p></div></div></div>
+<div><button data-c="iso" aria-label="Enlarge the ISO workshop certificate"><img src="certificate-iso.jpg" alt="" loading="lazy"></button><h3>ISO certification workshop</h3><p>“Roadmap to ISO 14001:2015 and ISO 45001:2018 Certification”, Department of MIE, CUET. December 2023</p></div>
+<div><button data-c="wad" aria-label="Enlarge the Wadhwani Foundation certificate"><img src="certificate-wad.jpg" alt="" loading="lazy"></button><h3>Employability Skills, JobReady</h3><p>113-hour course, Wadhwani Foundation. December 2024</p></div></div></div>
 <div class="w two" style="padding-bottom:clamp(44px,6vw,84px)"><div><h2>Training and presentation</h2><ul class="li"><li><b>Industrial attachment training</b>Bangladesh Industrial Technical Assistance Centre (BITAC), Ministry of Industries, 2023</li><li><b>Poster presentation</b>QPAIN 2025, with a certificate of presentation</li></ul></div>
 <div><h2>Leadership</h2><ul class="li"><li><b>Organizing Secretary</b>Greater Cumilla Students Forum, CUET, 2022 to 2024</li><li><b>Executive Member</b>Robo Mechatronics Association (RMA), 2023 to 2024</li></ul></div></div>
 <dialog id="big" aria-label="Certificate"><form method="dialog"><button>Close</button></form><img alt=""></dialog>
